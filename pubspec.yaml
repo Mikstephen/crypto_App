@@ -1,0 +1,33 @@
+name: crypto_app
+description: A new Flutter project.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.1.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  flutter_svg: ^2.0.7
+  local_auth: ^2.1.6
+  google_fonts: ^6.1.0
+  qr_flutter: ^4.1.0
+  smooth_page_indicator: ^1.2.1
+  pinput: ^3.0.1
+  flutter_riverpod: ^2.4.0
+  connectivity_plus: ^6.0.0
+  internet_connection_checker: ^1.0.0
+  image_picker: ^1.0.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icons/
+    - assets/images/
